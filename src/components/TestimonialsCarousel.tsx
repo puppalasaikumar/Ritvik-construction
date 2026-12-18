@@ -75,12 +75,12 @@ export function TestimonialsCarousel() {
         </Reveal>
 
         <div className="relative mt-8 flex items-center justify-center gap-3 sm:gap-6 lg:gap-10">
-          {/* Prev arrow */}
+          {/* Prev arrow (desktop/tablet flanking) */}
           <button
             type="button"
             onClick={handlePrev}
             aria-label="Previous testimonial"
-            className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#F5B82E] text-[#081426] shadow-md transition hover:scale-105 hover:bg-[#FFC94D] active:scale-95"
+            className="hidden h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#F5B82E] text-[#081426] shadow-md transition hover:scale-105 hover:bg-[#FFC94D] active:scale-95 sm:inline-flex"
           >
             <ChevronLeft className="h-5 w-5 stroke-[2.6]" aria-hidden="true" />
           </button>
@@ -134,19 +134,28 @@ export function TestimonialsCarousel() {
             </AnimatePresence>
           </div>
 
-          {/* Next arrow */}
+          {/* Next arrow (desktop/tablet flanking) */}
           <button
             type="button"
             onClick={handleNext}
             aria-label="Next testimonial"
-            className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#F5B82E] text-[#081426] shadow-md transition hover:scale-105 hover:bg-[#FFC94D] active:scale-95"
+            className="hidden h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#F5B82E] text-[#081426] shadow-md transition hover:scale-105 hover:bg-[#FFC94D] active:scale-95 sm:inline-flex"
           >
             <ChevronRight className="h-5 w-5 stroke-[2.6]" aria-hidden="true" />
           </button>
         </div>
 
-        {/* Pagination dots centered with subtle WCAG Pause/Play control */}
-        <div className="relative mx-auto mt-5 flex max-w-[820px] items-center justify-center">
+        {/* Mobile arrows + centered pagination dots + WCAG Pause/Play control */}
+        <div className="relative mx-auto mt-5 flex max-w-[820px] items-center justify-center gap-4">
+          <button
+            type="button"
+            onClick={handlePrev}
+            aria-label="Previous testimonial"
+            className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#F5B82E] text-[#081426] shadow-md transition active:scale-95 sm:hidden"
+          >
+            <ChevronLeft className="h-5 w-5 stroke-[2.6]" aria-hidden="true" />
+          </button>
+
           <div className="flex items-center gap-2.5" role="tablist" aria-label="Choose a testimonial">
             {TESTIMONIALS.map((item, idx) => {
               const isActive = idx === activeIndex;
@@ -167,11 +176,21 @@ export function TestimonialsCarousel() {
               );
             })}
           </div>
+
+          <button
+            type="button"
+            onClick={handleNext}
+            aria-label="Next testimonial"
+            className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#F5B82E] text-[#081426] shadow-md transition active:scale-95 sm:hidden"
+          >
+            <ChevronRight className="h-5 w-5 stroke-[2.6]" aria-hidden="true" />
+          </button>
+
           <button
             type="button"
             onClick={() => setIsPaused((prev) => !prev)}
             aria-label={isPaused ? "Play testimonial slideshow" : "Pause testimonial slideshow"}
-            className="absolute right-0 inline-flex h-7 w-7 items-center justify-center rounded-full border border-white/15 bg-white/5 text-[#B0C0D4] transition hover:border-[#F5B82E]/70 hover:text-white"
+            className="inline-flex h-7 w-7 items-center justify-center rounded-full border border-white/15 bg-white/5 text-[#B0C0D4] transition hover:border-[#F5B82E]/70 hover:text-white sm:absolute sm:right-0"
           >
             {isPaused ? <Play className="h-3 w-3" /> : <Pause className="h-3 w-3" />}
           </button>

@@ -23,7 +23,14 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
+const siteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+  : process.env.VERCEL_URL
+    ? `https://${process.env.VERCEL_URL}`
+    : "http://localhost:3000";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: `${SITE.name} | Modern Home Builders in Nirmal, Telangana`,
   description: SITE.description,
   keywords: [
@@ -71,7 +78,7 @@ export default function RootLayout({
     description: SITE.description,
     telephone: "+91-93909-41878",
     email: SITE.email,
-    image: "/images/hero-house.jpg",
+    image: `${siteUrl}/images/hero-house.jpg`,
     address: {
       "@type": "PostalAddress",
       addressLocality: SITE.city,

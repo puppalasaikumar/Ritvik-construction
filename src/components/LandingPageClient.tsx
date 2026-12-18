@@ -57,7 +57,7 @@ export function LandingPageClient() {
                 fill
                 priority
                 sizes="100vw"
-                className="object-cover object-[72%_65%] sm:object-[right_62%]"
+                className="object-cover object-[72%_65%] sm:object-[right_62%] 2xl:object-[right_32%]"
               />
               {/* Left-to-right navy gradient matching reference */}
               <div className="absolute inset-0 bg-[linear-gradient(90deg,#051122_0%,rgba(5,17,34,0.92)_24%,rgba(5,17,34,0.62)_43%,rgba(5,17,34,0.06)_66%,rgba(5,17,34,0.02)_100%)]" />
@@ -74,7 +74,7 @@ export function LandingPageClient() {
                   <span className="mx-2 text-white/45">|</span> CONSTRUCT
                 </p>
 
-                <h1 className="mt-3 font-heading text-[40px] leading-[1.08] font-bold tracking-tight text-white sm:text-[52px] lg:text-[56px]">
+                <h1 className="mt-3 font-heading text-[34px] leading-[1.08] font-bold tracking-tight text-white min-[375px]:text-[40px] sm:text-[52px] lg:text-[56px]">
                   Your Dream Home
                   <br />
                   Built with Trust
@@ -134,13 +134,15 @@ export function LandingPageClient() {
           >
             {/* Full-bleed angled villa backdrop fading right into navy */}
             <div className="pointer-events-none absolute inset-0 -z-10">
-              <Image
-                src="/images/why-choose-house.jpg"
-                alt="Modern cantilevered white box villa with warm wood soffits and glass balcony railings at dusk"
-                fill
-                sizes="100vw"
-                className="object-cover object-[18%_42%] lg:w-[70%] lg:object-[left_36%]"
-              />
+              <div className="absolute inset-y-0 left-0 w-full lg:w-[70%]">
+                <Image
+                  src="/images/why-choose-house.jpg"
+                  alt="Modern cantilevered white box villa with warm wood soffits and glass balcony railings at dusk"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 70vw"
+                  className="object-cover object-[18%_42%] lg:object-[left_36%]"
+                />
+              </div>
               <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(5,17,34,0.04)_0%,rgba(5,17,34,0.12)_32%,rgba(5,17,34,0.88)_55%,#051122_70%)]" />
               <div className="absolute inset-0 bg-[linear-gradient(180deg,#051122_0%,transparent_14%,transparent_84%,#051122_100%)]" />
               {/* Extra dark wash on mobile so text stays razor sharp */}
