@@ -36,10 +36,15 @@ export function LegalPageShell({
       <div className="border-b border-white/[0.08] bg-[#040E1D]">
         <div className="mx-auto flex max-w-[1220px] flex-wrap items-center justify-between gap-x-4 gap-y-1.5 px-4 py-2 text-[12.5px] text-[#DCE6F2] sm:px-6 lg:px-8">
           <div className="flex flex-wrap items-center gap-x-6 gap-y-1">
-            <span className="inline-flex items-center gap-1.5">
+            <a
+              href={SITE.mapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 transition hover:text-[#F5B82E]"
+            >
               <MapPin className="h-3.5 w-3.5 shrink-0 text-[#F5B82E]" aria-hidden="true" />
               <span>{SITE.locationShort}</span>
-            </span>
+            </a>
             <a
               href={SITE.phoneHref}
               className="inline-flex items-center gap-1.5 font-medium transition hover:text-[#F5B82E]"
@@ -208,7 +213,14 @@ export function LegalPageShell({
                     <p className="text-[11px] font-semibold uppercase tracking-wider text-[#F5B82E]">
                       Office Address
                     </p>
-                    <p className="mt-1 text-white">{SITE.locationFull}</p>
+                    <a
+                      href={SITE.mapsUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-1 inline-block text-white transition hover:text-[#F5B82E]"
+                    >
+                      {SITE.locationFull}
+                    </a>
                   </div>
                   <div className="rounded-lg border border-white/10 bg-[#051122]/80 p-3.5">
                     <p className="text-[11px] font-semibold uppercase tracking-wider text-[#F5B82E]">

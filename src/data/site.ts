@@ -12,6 +12,9 @@ export const SITE = {
   phoneHref: "tel:+919390941878",
   email: "ritvikconstruction.nirmal@gmail.com",
   emailHref: "mailto:ritvikconstruction.nirmal@gmail.com",
+  mapsUrl: "https://maps.app.goo.gl/nZCYwDd5Yv6XwyTq7",
+  mapsEmbedUrl:
+    "https://maps.google.com/maps?q=Nirmal%2C+Telangana+504106&t=&z=14&ie=UTF8&iwloc=&output=embed",
   copyrightYear: 2026,
   description:
     "High-quality, affordable, and modern house construction services in Nirmal, Telangana. Complete solutions from architectural design and approvals to turnkey handover.",

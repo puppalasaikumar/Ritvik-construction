@@ -242,7 +242,14 @@ export function InfoModal({
                 <p className="text-xs font-semibold uppercase tracking-wider text-[#F5B82E]">
                   Visit or Call Our Nirmal Team
                 </p>
-                <p className="mt-1 text-white">{SITE.locationFull}</p>
+                <a
+                  href={SITE.mapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-1 inline-block text-white underline-offset-4 transition hover:text-[#F5B82E] hover:underline"
+                >
+                  {SITE.locationFull} (Open in Google Maps)
+                </a>
                 <div className="mt-3 flex flex-wrap gap-4 text-sm">
                   <a href={SITE.phoneHref} className="font-semibold text-[#F5B82E] hover:underline">
                     {SITE.phoneDisplay}

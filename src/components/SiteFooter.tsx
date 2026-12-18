@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { ExternalLink, Mail, MapPin, Phone } from "lucide-react";
 import { BrandLogo } from "@/components/icons/BrandLogo";
 import { SocialIcon } from "@/components/icons/ServiceIcons";
 import {
@@ -115,7 +115,14 @@ export function SiteFooter() {
               <ul className="mt-3.5 space-y-2.5 text-[14px]">
                 <li className="flex items-start gap-2.5">
                   <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#F5B82E]" aria-hidden="true" />
-                  <span>{SITE.locationFull}</span>
+                  <a
+                    href={SITE.mapsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="transition hover:text-[#F5B82E]"
+                  >
+                    {SITE.locationFull}
+                  </a>
                 </li>
                 <li className="flex items-center gap-2.5">
                   <Phone className="h-4 w-4 shrink-0 text-[#F5B82E]" aria-hidden="true" />
@@ -144,6 +151,40 @@ export function SiteFooter() {
                   </a>
                 ))}
               </div>
+            </div>
+          </div>
+
+          {/* Embedded Google Maps Location Card */}
+          <div className="mt-10 overflow-hidden rounded-2xl border border-white/10 bg-[#08172B]/80">
+            <div className="flex flex-col items-start justify-between gap-3 border-b border-white/[0.08] px-5 py-3.5 sm:flex-row sm:items-center">
+              <div className="flex items-center gap-2.5">
+                <MapPin className="h-4 w-4 shrink-0 text-[#F5B82E]" aria-hidden="true" />
+                <p className="text-sm font-semibold text-white">
+                  Find Us on Google Maps{" "}
+                  <span className="font-normal text-[#B0C0D4]">
+                    &bull; {SITE.locationFull}
+                  </span>
+                </p>
+              </div>
+              <a
+                href={SITE.mapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[38px] shrink-0 items-center gap-1.5 rounded-lg bg-[#F5B82E] px-4 py-1.5 text-xs font-bold text-[#081426] transition hover:bg-[#FFC94D]"
+              >
+                <span>Open Exact Location</span>
+                <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+              </a>
+            </div>
+            <div className="relative h-[220px] w-full sm:h-[250px]">
+              <iframe
+                title={`${SITE.name} location map in ${SITE.locationShort}`}
+                src={SITE.mapsEmbedUrl}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+                className="h-full w-full border-0 grayscale-[20%] contrast-[1.04]"
+              />
             </div>
           </div>
 

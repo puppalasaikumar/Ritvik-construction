@@ -78,6 +78,7 @@ export default function RootLayout({
     description: SITE.description,
     telephone: "+91-93909-41878",
     email: SITE.email,
+    hasMap: SITE.mapsUrl,
     image: `${siteUrl}/images/hero-house.jpg`,
     address: {
       "@type": "PostalAddress",
