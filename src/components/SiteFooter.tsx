@@ -1,5 +1,6 @@
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { BrandLogo } from "@/components/icons/BrandLogo";
 import { SocialIcon } from "@/components/icons/ServiceIcons";
@@ -10,11 +11,7 @@ import {
   SOCIAL_LINKS,
 } from "@/data/site";
 
-interface SiteFooterProps {
-  onOpenLegal: (type: "privacy" | "terms") => void;
-}
-
-export function SiteFooter({ onOpenLegal }: SiteFooterProps) {
+export function SiteFooter() {
   return (
     <div id="contact">
       {/* Pre-footer CTA Banner */}
@@ -152,23 +149,21 @@ export function SiteFooter({ onOpenLegal }: SiteFooterProps) {
               &copy; {SITE.copyrightYear} {SITE.name}. All Rights Reserved.
             </p>
             <div className="flex items-center gap-3">
-              <button
-                type="button"
-                onClick={() => onOpenLegal("privacy")}
+              <Link
+                href="/privacy-policy"
                 className="transition hover:text-[#F5B82E]"
               >
                 Privacy Policy
-              </button>
+              </Link>
               <span aria-hidden="true" className="text-white/25">
                 |
               </span>
-              <button
-                type="button"
-                onClick={() => onOpenLegal("terms")}
+              <Link
+                href="/terms-and-conditions"
                 className="transition hover:text-[#F5B82E]"
               >
                 Terms &amp; Conditions
-              </button>
+              </Link>
             </div>
           </div>
         </div>

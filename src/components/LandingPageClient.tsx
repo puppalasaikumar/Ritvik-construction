@@ -258,7 +258,7 @@ export function LandingPageClient() {
         </main>
 
         {/* 7. PRE-FOOTER CTA & FOOTER */}
-        <SiteFooter onOpenLegal={(type) => setInfoModal({ type })} />
+        <SiteFooter />
 
         {/* Interactive Modals (native <dialog>) */}
         <QuoteModal

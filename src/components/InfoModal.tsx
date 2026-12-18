@@ -9,9 +9,7 @@ export type InfoModalState =
   | { type: "none" }
   | { type: "project"; project: ProjectItem }
   | { type: "all-projects" }
-  | { type: "about" }
-  | { type: "privacy" }
-  | { type: "terms" };
+  | { type: "about" };
 
 interface InfoModalProps {
   state: InfoModalState;
@@ -112,16 +110,6 @@ export function InfoModal({
                     {SITE.name}
                   </h1>
                 </>
-              )}
-              {state.type === "privacy" && (
-                <h1 id={titleId} className="font-heading text-2xl font-bold">
-                  Privacy Policy
-                </h1>
-              )}
-              {state.type === "terms" && (
-                <h1 id={titleId} className="font-heading text-2xl font-bold">
-                  Terms &amp; Conditions
-                </h1>
               )}
             </div>
 
@@ -277,46 +265,6 @@ export function InfoModal({
                   <ArrowRight className="h-4 w-4" />
                 </button>
               </div>
-            </div>
-          )}
-
-          {state.type === "privacy" && (
-            <div className="mt-5 space-y-3 text-sm leading-relaxed text-[#B0C0D4]">
-              <p>
-                {SITE.name} respects your privacy. This informational website does not collect,
-                sell, or store personal information on third-party tracking servers.
-              </p>
-              <p>
-                When you choose to contact us via phone ({SITE.phoneDisplay}) or email (
-                {SITE.email}), your details are used solely to respond to your construction
-                enquiry, provide project estimates, and coordinate consultations in Nirmal,
-                Telangana.
-              </p>
-              <p>
-                For any questions regarding this notice, please email us at{" "}
-                <a href={SITE.emailHref} className="text-[#F5B82E] hover:underline">
-                  {SITE.email}
-                </a>
-                .
-              </p>
-            </div>
-          )}
-
-          {state.type === "terms" && (
-            <div className="mt-5 space-y-3 text-sm leading-relaxed text-[#B0C0D4]">
-              <p>
-                All content on this website is provided for general information about residential
-                construction services offered by {SITE.name} in {SITE.locationFull}.
-              </p>
-              <p>
-                Project estimates, timelines, architectural designs, and material specifications
-                are finalized exclusively through a signed written agreement following site
-                inspection and consultation.
-              </p>
-              <p>
-                Representative architectural imagery is used to illustrate design styles and build
-                finishes available to homeowners.
-              </p>
             </div>
           )}
         </div>
