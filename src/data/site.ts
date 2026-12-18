@@ -279,6 +279,24 @@ export const TESTIMONIALS: TestimonialItem[] = [
     image: "/images/client-3.jpg",
     alt: "Portrait of homeowner Srinivas Rao from Nirmal",
   },
+  {
+    id: "karthik-goud",
+    quote:
+      "Their Vastu-friendly 3D design and transparent quotation made planning effortless. The structural work and exterior elevation turned out even better than expected.",
+    author: "Karthik Goud",
+    location: "Nirmal",
+    image: "/images/client-4.jpg",
+    alt: "Portrait of homeowner Karthik Goud from Nirmal",
+  },
+  {
+    id: "anitha-devi",
+    quote:
+      "We hired Ritvik House Construction for interior works and remodeling. The finishing quality, polite crew, and clear timelines gave our family complete peace of mind.",
+    author: "Anitha Devi",
+    location: "Nirmal",
+    image: "/images/client-5.jpg",
+    alt: "Portrait of homeowner Anitha Devi from Nirmal",
+  },
 ];
 
 export const NAV_LINKS = [

@@ -37,7 +37,7 @@ export function TestimonialsCarousel() {
     const timer = window.setInterval(() => {
       setDirection(1);
       setActiveIndex((prev) => (prev + 1) % count);
-    }, 6500);
+    }, 1500);
     return () => window.clearInterval(timer);
   }, [count, isHovering, isPaused]);
 
@@ -98,7 +98,7 @@ export function TestimonialsCarousel() {
                 initial={{ opacity: 0, x: direction * 20 }}
                 animate={{ opacity: 1, x: 0 }}
                 exit={{ opacity: 0, x: direction * -20 }}
-                transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
+                transition={{ duration: 0.26, ease: [0.22, 1, 0.36, 1] }}
                 className="flex flex-col items-center gap-5 sm:flex-row sm:items-center sm:gap-7"
               >
                 <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-full border-[3px] border-white/85 shadow-lg sm:h-[106px] sm:w-[106px]">
@@ -146,17 +146,17 @@ export function TestimonialsCarousel() {
         </div>
 
         {/* Mobile arrows + centered pagination dots + WCAG Pause/Play control */}
-        <div className="relative mx-auto mt-5 flex max-w-[820px] items-center justify-center gap-4">
+        <div className="relative mx-auto mt-5 flex max-w-[820px] items-center justify-center gap-3 sm:gap-4">
           <button
             type="button"
             onClick={handlePrev}
             aria-label="Previous testimonial"
-            className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#F5B82E] text-[#081426] shadow-md transition active:scale-95 sm:hidden"
+            className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#F5B82E] text-[#081426] shadow-md transition active:scale-95 sm:hidden"
           >
             <ChevronLeft className="h-5 w-5 stroke-[2.6]" aria-hidden="true" />
           </button>
 
-          <div className="flex items-center gap-2.5" role="tablist" aria-label="Choose a testimonial">
+          <div className="flex items-center gap-2" role="tablist" aria-label="Choose a testimonial">
             {TESTIMONIALS.map((item, idx) => {
               const isActive = idx === activeIndex;
               return (
@@ -167,10 +167,10 @@ export function TestimonialsCarousel() {
                   aria-selected={isActive}
                   aria-label={`Show testimonial ${idx + 1} from ${item.author}`}
                   onClick={() => goTo(idx)}
-                  className={`h-2.5 w-2.5 rounded-full transition-all duration-200 ${
+                  className={`h-2.5 rounded-full transition-all duration-200 ${
                     isActive
-                      ? "bg-[#F5B82E]"
-                      : "bg-[#6E8096]/70 hover:bg-white/70"
+                      ? "w-5 bg-[#F5B82E]"
+                      : "w-2.5 bg-[#6E8096]/70 hover:bg-white/70"
                   }`}
                 />
               );
@@ -181,7 +181,7 @@ export function TestimonialsCarousel() {
             type="button"
             onClick={handleNext}
             aria-label="Next testimonial"
-            className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#F5B82E] text-[#081426] shadow-md transition active:scale-95 sm:hidden"
+            className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#F5B82E] text-[#081426] shadow-md transition active:scale-95 sm:hidden"
           >
             <ChevronRight className="h-5 w-5 stroke-[2.6]" aria-hidden="true" />
           </button>
