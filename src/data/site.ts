@@ -109,19 +109,19 @@ export const SERVICES: ServiceItem[] = [
     ],
     gallery: [
       {
-        image: "/images/project-1.jpg",
-        alt: "Completed contemporary white and teak courtyard villa at dusk",
-        caption: "G+1 Contemporary Courtyard Villa with teak balcony soffits",
+        image: "/images/services/hc-site-2.jpg",
+        alt: "Construction engineers inspecting concrete slab steel reinforcement and conduits",
+        caption: "Slab reinforcement, conduit routing & engineer quality inspection",
       },
       {
-        image: "/images/project-2.jpg",
-        alt: "Stone-clad duplex home with cantilevered upper floor and terrace garden",
-        caption: "G+2 Stone-Clad Duplex with spacious covered parking",
+        image: "/images/services/hc-site-3.jpg",
+        alt: "Construction workers cutting and tying steel rebar columns on site",
+        caption: "Precision steel rebar fabrication for RCC columns and beams",
       },
       {
-        image: "/images/cta-construction.jpg",
-        alt: "Reinforced concrete framed house structure under construction at sunset",
-        caption: "Strong RCC column and slab structural framing in progress",
+        image: "/images/services/hc-site-1.jpg",
+        alt: "Aerial view of active concrete residential construction site with crew",
+        caption: "Supervised concrete slab and structural framing progress",
       },
     ],
     steps: [
@@ -156,8 +156,8 @@ export const SERVICES: ServiceItem[] = [
       "Photorealistic 3D exterior elevations",
       "Structural, electrical & plumbing drawings",
     ],
-    heroImage: "/images/why-choose-house.jpg",
-    heroAlt: "Modern minimalist cantilevered white architectural villa with warm lighting",
+    heroImage: "/images/services/arch-plan-1.jpg",
+    heroAlt: "Architect sketching detailed residential floor plan drawings with a scale ruler on a wooden desk",
     overviewParagraphs: [
       "Great homes start on paper. Our architectural design service blends natural ventilation, daylight, practical room circulation, and Vastu alignment with striking contemporary facades tailored to Telangana's warm climate.",
       "Before a single brick is laid, you can visualize your home in photorealistic 3D views—making layout adjustments effortless and avoiding costly on-site changes during construction.",
@@ -178,19 +178,19 @@ export const SERVICES: ServiceItem[] = [
     ],
     gallery: [
       {
+        image: "/images/why-choose-house.jpg",
+        alt: "Minimalist cantilevered white box villa elevation with warm recessed lighting",
+        caption: "3D-inspired cantilevered elevation concept with warm wood soffits",
+      },
+      {
         image: "/images/project-3.jpg",
         alt: "Minimalist pavilion home with deep shaded balconies and vertical wood louvers",
-        caption: "Deep overhanging slabs engineered for summer shade and curb appeal",
+        caption: "Deep overhanging slabs engineered for Telangana summer shade",
       },
       {
         image: "/images/project-4.jpg",
         alt: "Contemporary grey concrete and white stucco family residence",
-        caption: "Balanced concrete-and-timber facade concept with corner glazing",
-      },
-      {
-        image: "/images/hero-house.jpg",
-        alt: "Luxury twilight villa elevation with warm recessed soffit lights",
-        caption: "Evening exterior lighting & balcony railing visualization",
+        caption: "Balanced concrete-and-timber facade design with corner glazing",
       },
     ],
     steps: [
@@ -225,8 +225,8 @@ export const SERVICES: ServiceItem[] = [
       "Document checklist & application support",
       "Setback and zoning regulation guidance",
     ],
-    heroImage: "/images/project-3.jpg",
-    heroAlt: "Modern approved residential home with clean setbacks and compound wall in Nirmal",
+    heroImage: "/images/services/approval-sign.jpg",
+    heroAlt: "Signing official residential building approval and contract paperwork with a pen",
     overviewParagraphs: [
       "Securing local municipal permission is essential for a stress-free, legally compliant home build. Our team prepares accurate approval drawings aligned with Telangana municipal guidelines and supports you through the documentation and submission process in Nirmal.",
       "We help verify plot boundaries, road-width norms, setback requirements, and parking provisions early—preventing rejections, penalties, or delays before construction starts.",
@@ -247,14 +247,19 @@ export const SERVICES: ServiceItem[] = [
     ],
     gallery: [
       {
-        image: "/images/project-4.jpg",
-        alt: "Compliant modern two-story home with neat front compound and driveway",
-        caption: "Properly zoned residential frontage with clear driveway access",
+        image: "/images/services/arch-plan-1.jpg",
+        alt: "Preparing scaled architectural approval drawings and floor area plans",
+        caption: "Scaled municipal-format drawing preparation and setback review",
       },
       {
         image: "/images/project-1.jpg",
-        alt: "Contemporary residence with well-planned setbacks and greenery",
-        caption: "Balanced ground coverage with natural setbacks and landscaping",
+        alt: "Contemporary residence with well-planned setbacks and compound wall",
+        caption: "Approved residential layout with compliant setbacks and frontage",
+      },
+      {
+        image: "/images/project-2.jpg",
+        alt: "Properly zoned two-story duplex residence with covered parking",
+        caption: "Zoned G+2 residence with dedicated covered parking bay",
       },
     ],
     steps: [
@@ -289,8 +294,8 @@ export const SERVICES: ServiceItem[] = [
       "Waterproofing, plumbing & rewiring upgrades",
       "Clean execution with minimal disruption",
     ],
-    heroImage: "/images/project-2.jpg",
-    heroAlt: "Renovated contemporary duplex facade with stone cladding and glass terrace railing",
+    heroImage: "/images/services/reno-paint.jpg",
+    heroAlt: "Skilled carpenter measuring and cutting solid wood beams during home remodeling",
     overviewParagraphs: [
       "Love your neighborhood in Nirmal but outgrown your old home? Whether you want a fresh modern elevation, an additional first floor, expanded kitchen and living spaces, or essential waterproofing and rewiring, our team transforms older houses into comfortable modern residences.",
       "We begin with a practical structural inspection before recommending changes—ensuring every extension and remodeling upgrade is safe, durable, and thoughtfully budgeted.",
@@ -311,14 +316,19 @@ export const SERVICES: ServiceItem[] = [
     ],
     gallery: [
       {
-        image: "/images/project-4.jpg",
-        alt: "Modernized exterior facade featuring textured grey stone and cedar accents",
-        caption: "Modern facade transformation with textured grey finish and warm lighting",
+        image: "/images/services/reno-wall.jpg",
+        alt: "Paint roller applying fresh matte blue finish on smooth interior wall",
+        caption: "Interior wall repainting, putty leveling & fresh color makeovers",
       },
       {
-        image: "/images/why-choose-house.jpg",
-        alt: "Open cantilevered balcony remodel with glass railings and warm wood soffit",
-        caption: "Contemporary upper-floor extension and frameless balcony upgrade",
+        image: "/images/services/reno-tile.jpg",
+        alt: "Modern remodeled bathroom featuring glass shower enclosure and wood-framed mirror",
+        caption: "Complete bathroom remodeling with glass shower & modern vanity",
+      },
+      {
+        image: "/images/project-2.jpg",
+        alt: "Modernized duplex exterior facade with slate stone cladding and glass railings",
+        caption: "Exterior elevation makeover with stone cladding and glass parapets",
       },
     ],
     steps: [
@@ -353,8 +363,8 @@ export const SERVICES: ServiceItem[] = [
       "False ceiling & ambient LED lighting",
       "Tile, flooring & premium paint finishes",
     ],
-    heroImage: "/images/project-4.jpg",
-    heroAlt: "Warm glowing modern home interior visible through expansive glass corner windows",
+    heroImage: "/images/services/interior-modern.jpg",
+    heroAlt: "Modern wood-paneled living room opening into sleek island kitchen and patio glass doors",
     overviewParagraphs: [
       "Thoughtful interiors turn a solid structure into a warm, inviting home. We design and execute modern residential interiors that balance smart storage, easy maintenance, and timeless warmth—matching the architectural character of your house.",
       "From modular kitchens and floor-to-ceiling wardrobes to gypsum/wooden false ceilings, TV units, and layered LED cove lighting, our team coordinates finishes cleanly under one roof.",
@@ -375,14 +385,19 @@ export const SERVICES: ServiceItem[] = [
     ],
     gallery: [
       {
-        image: "/images/why-choose-house.jpg",
-        alt: "Warm illuminated open-plan living room framed in wood ceilings and dark glass",
-        caption: "Warm wood soffits, layered lighting, and seamless indoor-outdoor flow",
+        image: "/images/services/interior-kitchen.jpg",
+        alt: "Sleek white and grey modular kitchen with marble countertop and built-in oven",
+        caption: "Modular kitchen with soft-close cabinets & built-in appliances",
       },
       {
-        image: "/images/project-1.jpg",
-        alt: "Contemporary residence with inviting amber interior lighting at dusk",
-        caption: "Thoughtful ambient interior illumination across living and balcony zones",
+        image: "/images/services/interior-living.jpg",
+        alt: "Bright modern living room with warm leather sofa, wooden table, and indoor plants",
+        caption: "Warm sunlit living room styling with natural wood & neutral finishes",
+      },
+      {
+        image: "/images/services/interior-dining.jpg",
+        alt: "Open contemporary living area featuring floating wood staircase and tall glass walls",
+        caption: "Double-height living interior with floating timber staircase",
       },
     ],
     steps: [
@@ -417,8 +432,8 @@ export const SERVICES: ServiceItem[] = [
       "Procurement, labor & quality managed in-house",
       "On-schedule handover ready to move in",
     ],
-    heroImage: "/images/project-1.jpg",
-    heroAlt: "Completed turnkey contemporary villa ready for move-in in Nirmal",
+    heroImage: "/images/services/turnkey-keys.jpg",
+    heroAlt: "Silver house keys beside a miniature residential home symbolizing turnkey key handover",
     overviewParagraphs: [
       "Want a stress-free home build without coordinating architects, masons, electricians, plumbers, painters, and material suppliers separately? Our Turnkey Projects package places single-point responsibility with Ritvik House Construction from day one until we hand over the keys.",
       "You get one clear contract, one itemized Bill of Quantities (BOQ), one dedicated site team, transparent stage payments, and a move-in-ready home built to agreed quality and schedule standards.",
@@ -439,19 +454,19 @@ export const SERVICES: ServiceItem[] = [
     ],
     gallery: [
       {
-        image: "/images/hero-house.jpg",
-        alt: "Completed turnkey two-story modern luxury home at twilight",
-        caption: "End-to-end delivered residence from blueprint to illuminated facade",
+        image: "/images/services/turnkey-home.jpg",
+        alt: "Move-in-ready modern timber and glass home illuminated at dusk with green lawn",
+        caption: "Complete move-in-ready home delivered with landscaping & lighting",
       },
       {
-        image: "/images/project-2.jpg",
-        alt: "Turnkey stone-clad duplex residence in Nirmal",
-        caption: "Complete design, civil, electrical, finishing & landscaping delivery",
+        image: "/images/services/turnkey-room.jpg",
+        alt: "Spotless finished open-plan dining and living room ready for family move-in",
+        caption: "Finished interior dining & living rooms handed over spotless",
       },
       {
-        image: "/images/project-3.jpg",
-        alt: "Spacious completed minimalist pavilion home with paved courtyard",
-        caption: "Ready-to-move family residence with paved parking and lighting",
+        image: "/images/services/hc-site-2.jpg",
+        alt: "Single-point supervised construction site team inspecting slab work",
+        caption: "Single-point site management from excavation through final handover",
       },
     ],
     steps: [
