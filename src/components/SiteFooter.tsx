@@ -7,6 +7,7 @@ import { SocialIcon } from "@/components/icons/ServiceIcons";
 import {
   FOOTER_QUICK_LINKS,
   FOOTER_SERVICES,
+  SERVICES,
   SITE,
   SOCIAL_LINKS,
 } from "@/data/site";
@@ -62,9 +63,9 @@ export function SiteFooter() {
           <div className="grid grid-cols-1 gap-9 sm:grid-cols-2 lg:grid-cols-[1.2fr_0.65fr_0.95fr_1.35fr] lg:gap-8">
             {/* Brand column */}
             <div>
-              <a href="#home" aria-label={`${SITE.name} Home`}>
+              <Link href="/" aria-label={`${SITE.name} Home`}>
                 <BrandLogo compact />
-              </a>
+              </Link>
               <p className="mt-4 max-w-[300px] text-[14px] leading-relaxed text-[#B0C0D4]">
                 Your trusted construction partner in Nirmal for quality, affordable and modern
                 homes.
@@ -77,12 +78,12 @@ export function SiteFooter() {
               <ul className="mt-3.5 space-y-2 text-[14px]">
                 {FOOTER_QUICK_LINKS.map((item) => (
                   <li key={item.label}>
-                    <a
-                      href={item.href}
+                    <Link
+                      href={item.href.startsWith("#") ? `/${item.href}` : item.href}
                       className="text-[#DCE6F2]/90 transition hover:text-[#F5B82E]"
                     >
                       {item.label}
-                    </a>
+                    </Link>
                   </li>
                 ))}
               </ul>
@@ -92,16 +93,19 @@ export function SiteFooter() {
             <div>
               <h3 className="font-heading text-[16px] font-bold text-white">Our Services</h3>
               <ul className="mt-3.5 space-y-2 text-[14px]">
-                {FOOTER_SERVICES.map((label) => (
-                  <li key={label}>
-                    <a
-                      href="#services"
-                      className="text-[#DCE6F2]/90 transition hover:text-[#F5B82E]"
-                    >
-                      {label}
-                    </a>
-                  </li>
-                ))}
+                {FOOTER_SERVICES.map((label) => {
+                  const match = SERVICES.find((s) => s.title === label);
+                  return (
+                    <li key={label}>
+                      <Link
+                        href={match ? `/services/${match.id}` : "/#services"}
+                        className="text-[#DCE6F2]/90 transition hover:text-[#F5B82E]"
+                      >
+                        {label}
+                      </Link>
+                    </li>
+                  );
+                })}
               </ul>
             </div>
 

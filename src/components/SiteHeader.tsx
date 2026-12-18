@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useEffect, useRef, useState } from "react";
+import Link from "next/link";
 import { ChevronDown, Mail, MapPin, Menu, Phone, X } from "lucide-react";
 import { BrandLogo } from "@/components/icons/BrandLogo";
 import { SocialIcon } from "@/components/icons/ServiceIcons";
@@ -167,15 +168,13 @@ export function SiteHeader({ onOpenQuote }: SiteHeaderProps) {
                           >
                             {SERVICES.map((svc) => (
                               <li key={svc.id}>
-                                <a
-                                  href="#services"
-                                  onClick={() => {
-                                    handleNavClick("services");
-                                  }}
+                                <Link
+                                  href={`/services/${svc.id}`}
+                                  onClick={() => handleNavClick("services")}
                                   className="block rounded-lg px-3.5 py-2.5 text-sm font-medium text-white/90 transition hover:bg-white/[0.07] hover:text-[#F5B82E]"
                                 >
                                   {svc.title}
-                                </a>
+                                </Link>
                               </li>
                             ))}
                           </ul>
@@ -259,13 +258,13 @@ export function SiteHeader({ onOpenQuote }: SiteHeaderProps) {
                         <ul className="mt-1 ml-3 space-y-1 border-l border-[#F5B82E]/35 pl-3">
                           {SERVICES.map((svc) => (
                             <li key={svc.id}>
-                              <a
-                                href="#services"
+                              <Link
+                                href={`/services/${svc.id}`}
                                 onClick={() => handleNavClick("services")}
                                 className="flex min-h-[40px] items-center rounded-md px-2 text-sm text-[#B0C0D4] hover:text-[#F5B82E]"
                               >
                                 {svc.title}
-                              </a>
+                              </Link>
                             </li>
                           ))}
                         </ul>

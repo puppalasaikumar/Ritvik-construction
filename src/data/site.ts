@@ -42,17 +42,44 @@ export const HERO_STATS = [
   },
 ] as const;
 
+export interface ServiceGalleryItem {
+  image: string;
+  alt: string;
+  caption: string;
+}
+
+export interface ServiceStepItem {
+  number: string;
+  title: string;
+  description: string;
+}
+
+export interface ServiceFaqItem {
+  question: string;
+  answer: string;
+}
+
 export interface ServiceItem {
   id: string;
   title: string;
+  tagline: string;
   shortDesc: string;
   highlights: string[];
+  heroImage: string;
+  heroAlt: string;
+  overviewParagraphs: string[];
+  quickFacts: { label: string; value: string }[];
+  included: string[];
+  gallery: ServiceGalleryItem[];
+  steps: ServiceStepItem[];
+  faqs: ServiceFaqItem[];
 }
 
 export const SERVICES: ServiceItem[] = [
   {
     id: "house-construction",
     title: "House Construction",
+    tagline: "Independent Homes & Duplexes Built for Generations",
     shortDesc:
       "End-to-end independent home and duplex construction built with strong structural engineering and trusted materials.",
     highlights: [
@@ -60,10 +87,68 @@ export const SERVICES: ServiceItem[] = [
       "Quality cement, steel, and branded fittings",
       "Daily site supervision with photo updates",
     ],
+    heroImage: "/images/hero-house.jpg",
+    heroAlt: "Modern two-story independent residence constructed in Nirmal at twilight",
+    overviewParagraphs: [
+      "Building your family home is a once-in-a-lifetime investment. At Ritvik House Construction, we construct independent houses, G+1 and G+2 duplex residences, and modern villas across Nirmal, Telangana with strict structural standards and transparent execution.",
+      "From excavation and plinth protection to brickwork, plastering, waterproofing, electrical, plumbing, flooring, and final elevation painting, every stage is supervised by experienced site engineers and communicated clearly with photo updates and stage-wise billing.",
+    ],
+    quickFacts: [
+      { label: "Ideal For", value: "Independent Homes & Duplexes" },
+      { label: "Construction Type", value: "RCC Framed Structure" },
+      { label: "Service Area", value: "Nirmal, Telangana" },
+      { label: "Pricing Model", value: "Transparent BOQ / Stage-wise" },
+    ],
+    included: [
+      "Site layout marking, soil assessment & RCC foundation work",
+      "Columns, beams, slabs & lintels using specified cement and TMT steel",
+      "Quality red brick / AAC block masonry with smooth internal & external plaster",
+      "Concealed electrical wiring, CPVC/UPVC plumbing & sanitary fixtures",
+      "Waterproofing for bathrooms, sump, overhead tank & terrace slab",
+      "Flooring, doors/windows, interior painting & modern front elevation finishes",
+    ],
+    gallery: [
+      {
+        image: "/images/project-1.jpg",
+        alt: "Completed contemporary white and teak courtyard villa at dusk",
+        caption: "G+1 Contemporary Courtyard Villa with teak balcony soffits",
+      },
+      {
+        image: "/images/project-2.jpg",
+        alt: "Stone-clad duplex home with cantilevered upper floor and terrace garden",
+        caption: "G+2 Stone-Clad Duplex with spacious covered parking",
+      },
+      {
+        image: "/images/cta-construction.jpg",
+        alt: "Reinforced concrete framed house structure under construction at sunset",
+        caption: "Strong RCC column and slab structural framing in progress",
+      },
+    ],
+    steps: [
+      { number: "01", title: "Site Visit & Requirements", description: "Inspect your plot in Nirmal and understand rooms, Vastu, and budget." },
+      { number: "02", title: "Plan & Written Quote", description: "Finalize 2D/3D layout and an itemized stage-wise cost estimate." },
+      { number: "03", title: "Supervised Construction", description: "Execute foundation through finishing with regular progress photos." },
+      { number: "04", title: "Quality Check & Handover", description: "Complete walkthrough inspection and deliver your ready home on time." },
+    ],
+    faqs: [
+      {
+        question: "Do you offer both material-contract and labor-contract options?",
+        answer: "Yes. We discuss the best arrangement during consultation and provide a clear written scope detailing every material brand, grade, and stage payment before work begins.",
+      },
+      {
+        question: "How long does a typical G+1 house take to build in Nirmal?",
+        answer: "Most G+1 independent homes take approximately 8 to 12 months depending on built-up area, design complexity, weather, and finish selections.",
+      },
+      {
+        question: "Can I get regular site updates if I live outside Nirmal?",
+        answer: "Absolutely. We share regular milestone photos and updates over phone/WhatsApp so you always know exactly how construction is progressing.",
+      },
+    ],
   },
   {
     id: "architectural-designs",
     title: "Architectural Designs",
+    tagline: "Vastu-Compliant Floor Plans & Modern 3D Elevations",
     shortDesc:
       "Functional, Vastu-aligned floor plans and realistic 3D front elevations crafted around your family's lifestyle.",
     highlights: [
@@ -71,10 +156,68 @@ export const SERVICES: ServiceItem[] = [
       "Photorealistic 3D exterior elevations",
       "Structural, electrical & plumbing drawings",
     ],
+    heroImage: "/images/why-choose-house.jpg",
+    heroAlt: "Modern minimalist cantilevered white architectural villa with warm lighting",
+    overviewParagraphs: [
+      "Great homes start on paper. Our architectural design service blends natural ventilation, daylight, practical room circulation, and Vastu alignment with striking contemporary facades tailored to Telangana's warm climate.",
+      "Before a single brick is laid, you can visualize your home in photorealistic 3D views—making layout adjustments effortless and avoiding costly on-site changes during construction.",
+    ],
+    quickFacts: [
+      { label: "Deliverables", value: "2D, 3D & Working Drawings" },
+      { label: "Planning Style", value: "Vastu-Aligned Modern" },
+      { label: "Revisions", value: "Collaborative Concept Review" },
+      { label: "Execution Ready", value: "Structural & MEP Plans" },
+    ],
+    included: [
+      "Plot measurement review, setback planning & orientation study",
+      "Custom 2D floor plans with practical furniture placement",
+      "Vastu-compliant kitchen, pooja, bedroom & staircase zoning",
+      "Photorealistic 3D front & corner exterior elevation views",
+      "Structural column, footing, beam & slab reinforcement drawings",
+      "Electrical point layout, lighting plan & plumbing schematic drawings",
+    ],
+    gallery: [
+      {
+        image: "/images/project-3.jpg",
+        alt: "Minimalist pavilion home with deep shaded balconies and vertical wood louvers",
+        caption: "Deep overhanging slabs engineered for summer shade and curb appeal",
+      },
+      {
+        image: "/images/project-4.jpg",
+        alt: "Contemporary grey concrete and white stucco family residence",
+        caption: "Balanced concrete-and-timber facade concept with corner glazing",
+      },
+      {
+        image: "/images/hero-house.jpg",
+        alt: "Luxury twilight villa elevation with warm recessed soffit lights",
+        caption: "Evening exterior lighting & balcony railing visualization",
+      },
+    ],
+    steps: [
+      { number: "01", title: "Discovery Brief", description: "Gather plot size, road facing, family needs, and style preferences." },
+      { number: "02", title: "2D Space Planning", description: "Develop efficient Vastu-friendly floor plans for your review." },
+      { number: "03", title: "3D Elevation Design", description: "Create realistic daylight and twilight facade visuals." },
+      { number: "04", title: "Working Drawings", description: "Issue structural, electrical & plumbing blueprints for site execution." },
+    ],
+    faqs: [
+      {
+        question: "Are all floor plans aligned with Vastu principles?",
+        answer: "Yes. We incorporate traditional Vastu preferences—entrance orientation, kitchen, master bedroom, pooja room, and staircase positioning—without sacrificing ventilation or usability.",
+      },
+      {
+        question: "Can we modify the 3D exterior design before finalization?",
+        answer: "Yes. We review concepts with your family and refine colors, cladding, railings, and balcony proportions until you are fully confident in the final elevation.",
+      },
+      {
+        question: "Do you provide architectural designs even if we haven't finalized construction?",
+        answer: "Yes. You can engage us purely for 2D/3D design and estimation, or continue seamlessly into full construction.",
+      },
+    ],
   },
   {
     id: "building-approval",
     title: "Building Approval",
+    tagline: "Hassle-Free TS-bPASS & Municipal Plan Documentation",
     shortDesc:
       "Complete municipal documentation and plan submission assistance to keep your Nirmal build fully compliant.",
     highlights: [
@@ -82,10 +225,63 @@ export const SERVICES: ServiceItem[] = [
       "Document checklist & application support",
       "Setback and zoning regulation guidance",
     ],
+    heroImage: "/images/project-3.jpg",
+    heroAlt: "Modern approved residential home with clean setbacks and compound wall in Nirmal",
+    overviewParagraphs: [
+      "Securing local municipal permission is essential for a stress-free, legally compliant home build. Our team prepares accurate approval drawings aligned with Telangana municipal guidelines and supports you through the documentation and submission process in Nirmal.",
+      "We help verify plot boundaries, road-width norms, setback requirements, and parking provisions early—preventing rejections, penalties, or delays before construction starts.",
+    ],
+    quickFacts: [
+      { label: "Framework", value: "TS-bPASS / Local Municipal" },
+      { label: "Coverage", value: "Residential Plots & Duplexes" },
+      { label: "Location", value: "Nirmal Municipality & Surroundings" },
+      { label: "Support", value: "Drawings & Filing Assistance" },
+    ],
+    included: [
+      "Site inspection & plot boundary dimension verification",
+      "Preparation of approval-format CAD drawings & floor area statements",
+      "Guidance on mandatory front, rear, and side setback norms",
+      "Complete document checklist preparation for owner verification",
+      "Online submission support aligned with TS-bPASS portal requirements",
+      "Coordination support for minor drawing clarifications if raised",
+    ],
+    gallery: [
+      {
+        image: "/images/project-4.jpg",
+        alt: "Compliant modern two-story home with neat front compound and driveway",
+        caption: "Properly zoned residential frontage with clear driveway access",
+      },
+      {
+        image: "/images/project-1.jpg",
+        alt: "Contemporary residence with well-planned setbacks and greenery",
+        caption: "Balanced ground coverage with natural setbacks and landscaping",
+      },
+    ],
+    steps: [
+      { number: "01", title: "Document Review", description: "Check link documents, plot survey dimensions, and road facing details." },
+      { number: "02", title: "Compliance Check", description: "Verify permissible floors, height, FAR, and setback rules." },
+      { number: "03", title: "Approval Drawings", description: "Prepare clean municipal-format plans ready for upload." },
+      { number: "04", title: "Filing Support", description: "Assist with portal submission and respond to technical queries." },
+    ],
+    faqs: [
+      {
+        question: "Are government approval fees included in the drawing service?",
+        answer: "Official municipal fees and statutory charges are paid directly by the plot owner to the government portal. We clearly outline our documentation service scope upfront.",
+      },
+      {
+        question: "How long does building permission take?",
+        answer: "Timelines depend on plot category, document completeness, and municipal verification under TS-bPASS. Accurate drawings and clean documents help minimize delays.",
+      },
+      {
+        question: "What basic documents do I need to get started?",
+        answer: "Typically registered sale deed/title document, link documents, recent encumbrance certificate (EC), property tax or layout copy, and owner ID proof.",
+      },
+    ],
   },
   {
     id: "renovation-remodeling",
     title: "Renovation & Remodeling",
+    tagline: "Modern Upgrades, Floor Additions & Facade Makeovers",
     shortDesc:
       "Modern upgrades, floor additions, facade makeovers, and structural strengthening for existing homes.",
     highlights: [
@@ -93,10 +289,63 @@ export const SERVICES: ServiceItem[] = [
       "Waterproofing, plumbing & rewiring upgrades",
       "Clean execution with minimal disruption",
     ],
+    heroImage: "/images/project-2.jpg",
+    heroAlt: "Renovated contemporary duplex facade with stone cladding and glass terrace railing",
+    overviewParagraphs: [
+      "Love your neighborhood in Nirmal but outgrown your old home? Whether you want a fresh modern elevation, an additional first floor, expanded kitchen and living spaces, or essential waterproofing and rewiring, our team transforms older houses into comfortable modern residences.",
+      "We begin with a practical structural inspection before recommending changes—ensuring every extension and remodeling upgrade is safe, durable, and thoughtfully budgeted.",
+    ],
+    quickFacts: [
+      { label: "Services", value: "Extensions, Facades & Repairs" },
+      { label: "Safety First", value: "Structural Inspection Before Work" },
+      { label: "Execution", value: "Clean & Scheduled Phases" },
+      { label: "Area", value: "Nirmal, Telangana" },
+    ],
+    included: [
+      "Structural evaluation prior to additional floor or wall alterations",
+      "Room reconfiguration, kitchen expansion & bathroom modernization",
+      "Contemporary front elevation makeovers (cladding, louvers, lighting, railings)",
+      "Roof terrace & wet-area waterproofing and dampness treatment",
+      "Complete electrical rewiring, DB upgrades & CPVC plumbing replacement",
+      "New tile/granite flooring, door/window upgrades & fresh exterior/interior painting",
+    ],
+    gallery: [
+      {
+        image: "/images/project-4.jpg",
+        alt: "Modernized exterior facade featuring textured grey stone and cedar accents",
+        caption: "Modern facade transformation with textured grey finish and warm lighting",
+      },
+      {
+        image: "/images/why-choose-house.jpg",
+        alt: "Open cantilevered balcony remodel with glass railings and warm wood soffit",
+        caption: "Contemporary upper-floor extension and frameless balcony upgrade",
+      },
+    ],
+    steps: [
+      { number: "01", title: "Home Assessment", description: "Inspect existing walls, slab strength, plumbing, and seepage issues." },
+      { number: "02", title: "Upgrade Proposal", description: "Recommend layout/facade improvements with transparent cost options." },
+      { number: "03", title: "Phased Remodeling", description: "Carry out demolition, civil upgrades, and finishing cleanly." },
+      { number: "04", title: "Final Inspection", description: "Verify waterproofing, electrical safety, and paint finish before wrap-up." },
+    ],
+    faqs: [
+      {
+        question: "Can we add a new floor on top of our existing house?",
+        answer: "In many cases yes, subject to a structural strength check of the existing foundation and columns. We always inspect the structure first before quoting an extension.",
+      },
+      {
+        question: "Can you fix recurring roof leakage and wall dampness?",
+        answer: "Yes. We identify the underlying seepage source—terrace cracks, plumbing joints, or external plaster—and apply proper waterproofing before repainting.",
+      },
+      {
+        question: "Do you handle partial renovations like only the kitchen or front elevation?",
+        answer: "Yes. We take on both targeted upgrades (front elevation, kitchen, bathrooms, waterproofing) and full-home remodeling.",
+      },
+    ],
   },
   {
     id: "interior-works",
     title: "Interior Works",
+    tagline: "Warm, Functional Interiors Tailored to Daily Living",
     shortDesc:
       "Warm, modern interiors combining modular kitchens, false ceilings, wardrobes, and thoughtful lighting.",
     highlights: [
@@ -104,16 +353,126 @@ export const SERVICES: ServiceItem[] = [
       "False ceiling & ambient LED lighting",
       "Tile, flooring & premium paint finishes",
     ],
+    heroImage: "/images/project-4.jpg",
+    heroAlt: "Warm glowing modern home interior visible through expansive glass corner windows",
+    overviewParagraphs: [
+      "Thoughtful interiors turn a solid structure into a warm, inviting home. We design and execute modern residential interiors that balance smart storage, easy maintenance, and timeless warmth—matching the architectural character of your house.",
+      "From modular kitchens and floor-to-ceiling wardrobes to gypsum/wooden false ceilings, TV units, and layered LED cove lighting, our team coordinates finishes cleanly under one roof.",
+    ],
+    quickFacts: [
+      { label: "Focus", value: "Modular Kitchens, Woodwork & Ceilings" },
+      { label: "Materials", value: "Termite-Resistant Ply & Branded Hardware" },
+      { label: "Lighting", value: "False Ceiling & Warm LED Design" },
+      { label: "Coordination", value: "Seamless Finish Integration" },
+    ],
+    included: [
+      "L-shaped, U-shaped, and parallel modular kitchen cabinets with soft-close hardware",
+      "Custom bedroom wardrobes, lofts, study tables & dresser units",
+      "Living room TV feature panels, foyer partitions & pooja room woodwork",
+      "Gypsum / POP false ceiling design with recessed warm LED & cove lighting",
+      "Wall textures, premium emulsion painting, accent stone & mirror paneling",
+      "Electrical switchboard coordination, lighting fixtures & final deep clean",
+    ],
+    gallery: [
+      {
+        image: "/images/why-choose-house.jpg",
+        alt: "Warm illuminated open-plan living room framed in wood ceilings and dark glass",
+        caption: "Warm wood soffits, layered lighting, and seamless indoor-outdoor flow",
+      },
+      {
+        image: "/images/project-1.jpg",
+        alt: "Contemporary residence with inviting amber interior lighting at dusk",
+        caption: "Thoughtful ambient interior illumination across living and balcony zones",
+      },
+    ],
+    steps: [
+      { number: "01", title: "Lifestyle Consultation", description: "Understand storage needs, color palette, lighting mood, and budget." },
+      { number: "02", title: "Material & Finish Selection", description: "Finalize laminates, plywood grades, hardware, and ceiling designs." },
+      { number: "03", title: "Fabrication & Execution", description: "Precision carpentry, false ceiling, electrical & painting installation." },
+      { number: "04", title: "Styling & Handover", description: "Hardware alignment, lighting check, and spotless room-by-room handover." },
+    ],
+    faqs: [
+      {
+        question: "Can I choose laminate colors, granite, and hardware brands?",
+        answer: "Yes. We present curated material options during planning and confirm every brand and finish with you before fabrication begins.",
+      },
+      {
+        question: "Do you handle interiors for newly purchased homes built by others?",
+        answer: "Yes. We execute complete interior packages for both homes we construct and existing apartments or independent houses in Nirmal.",
+      },
+      {
+        question: "How long do full home interior works usually take?",
+        answer: "Typical 2BHK or 3BHK interior execution takes about 6 to 10 weeks depending on woodwork volume and material selections.",
+      },
+    ],
   },
   {
     id: "turnkey-projects",
     title: "Turnkey Projects",
+    tagline: "One Team. One Contract. From Empty Plot to Key Handover.",
     shortDesc:
       "Single-point responsibility from initial soil excavation to final key handover with transparent stage pricing.",
     highlights: [
       "Fixed-scope BOQ with no hidden costs",
       "Procurement, labor & quality managed in-house",
       "On-schedule handover ready to move in",
+    ],
+    heroImage: "/images/project-1.jpg",
+    heroAlt: "Completed turnkey contemporary villa ready for move-in in Nirmal",
+    overviewParagraphs: [
+      "Want a stress-free home build without coordinating architects, masons, electricians, plumbers, painters, and material suppliers separately? Our Turnkey Projects package places single-point responsibility with Ritvik House Construction from day one until we hand over the keys.",
+      "You get one clear contract, one itemized Bill of Quantities (BOQ), one dedicated site team, transparent stage payments, and a move-in-ready home built to agreed quality and schedule standards.",
+    ],
+    quickFacts: [
+      { label: "Responsibility", value: "Single-Point End-to-End" },
+      { label: "Scope", value: "Design + Build + Finishing" },
+      { label: "Pricing", value: "Clear Fixed-Scope BOQ" },
+      { label: "Best For", value: "Busy Families & NRI Owners" },
+    ],
+    included: [
+      "Complete architectural 2D floor plans, Vastu planning & 3D elevations",
+      "Municipal approval drawing & documentation support",
+      "Full civil construction: excavation, RCC structure, masonry, plaster & waterproofing",
+      "Complete electrical, plumbing, sanitaryware, flooring & tile installation",
+      "Doors, windows, railings, interior/exterior painting & front compound wall (as agreed)",
+      "Final walkthrough checklist, cleaning & move-in-ready key handover",
+    ],
+    gallery: [
+      {
+        image: "/images/hero-house.jpg",
+        alt: "Completed turnkey two-story modern luxury home at twilight",
+        caption: "End-to-end delivered residence from blueprint to illuminated facade",
+      },
+      {
+        image: "/images/project-2.jpg",
+        alt: "Turnkey stone-clad duplex residence in Nirmal",
+        caption: "Complete design, civil, electrical, finishing & landscaping delivery",
+      },
+      {
+        image: "/images/project-3.jpg",
+        alt: "Spacious completed minimalist pavilion home with paved courtyard",
+        caption: "Ready-to-move family residence with paved parking and lighting",
+      },
+    ],
+    steps: [
+      { number: "01", title: "Consultation & Estimate", description: "Align plot requirements, floor count, finishes, and target budget." },
+      { number: "02", title: "Design & Fixed BOQ", description: "Sign off on 2D/3D plans, exact material brands, and stage schedule." },
+      { number: "03", title: "Single-Point Build", description: "We manage procurement, workforce, supervision & milestone updates." },
+      { number: "04", title: "Move-In Handover", description: "Joint final inspection and smooth key handover on schedule." },
+    ],
+    faqs: [
+      {
+        question: "Why choose turnkey instead of hiring separate contractors?",
+        answer: "Turnkey eliminates blame-shifting between trades, prevents material wastage, saves dozens of hours of vendor coordination, and gives you clear single-point accountability for quality and timelines.",
+      },
+      {
+        question: "Can we upgrade specific tiles, fixtures, or wood later?",
+        answer: "Yes. Any optional upgrade outside the agreed BOQ allowance is quoted clearly in writing as a Variation Order and executed only after your approval.",
+      },
+      {
+        question: "Is turnkey suitable if I live in Hyderabad or abroad while building in Nirmal?",
+        answer: "Yes. Turnkey projects are especially popular with families living away from Nirmal because we manage daily site execution and send clear photo and stage updates.",
+      },
     ],
   },
 ];

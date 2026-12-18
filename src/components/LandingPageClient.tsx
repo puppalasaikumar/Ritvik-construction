@@ -125,7 +125,7 @@ export function LandingPageClient() {
           </section>
 
           {/* 2. OUR SERVICES */}
-          <ServicesSection onOpenQuote={openQuote} />
+          <ServicesSection />
 
           {/* 3. WHY CHOOSE RITVIK HOUSE CONSTRUCTION? */}
           <section
